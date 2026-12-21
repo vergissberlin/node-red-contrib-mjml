@@ -28,8 +28,8 @@ importers:
         specifier: 5.0.4
         version: 5.0.4(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       node-red-node-email:
-        specifier: 5.2.5
-        version: 5.2.5
+        specifier: 5.5.3
+        version: 5.5.3
       node-red-node-test-helper:
         specifier: 0.3.6
         version: 0.3.6(supports-color@8.1.1)
@@ -1445,8 +1445,8 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  node-red-node-email@5.2.5:
-    resolution: {integrity: sha512-CgwLgjNjNqyYfC88Fz1XF0YfVaBQATBk/hKtAOk+yQd+Gmt2BXi0I7r/8hlF4N4N75cSkH4fsS4BkOuTYU3V9A==}
+  node-red-node-email@5.5.3:
+    resolution: {integrity: sha512-neNhLbprHFRLtZHos4x+ibKEybMJyBx/3Jb9w7e3AGudzpO8lutD2Y0kqqkq9mTR/trMItZive3RlNQFZuMQfg==}
     engines: {node: '>=20.0.0'}
     bundledDependencies:
       - imap
@@ -4280,7 +4280,7 @@ snapshots:
       - debug
       - supports-color
 
-  node-red-node-email@5.2.5: {}
+  node-red-node-email@5.5.3: {}
 
   node-red-node-test-helper@0.3.6(supports-color@8.1.1):
     dependencies:
